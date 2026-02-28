@@ -1,0 +1,10 @@
+# Не копировать в образ
+.git
+.github
+*.db
+scheduler.db
+tests
+*.test
+*.md
+.env
+.env.*
